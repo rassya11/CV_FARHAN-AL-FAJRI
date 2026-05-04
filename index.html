@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV Farhan Al Fajri - Profesional</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f4f6f8;
+    color: #333;
+}
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+header {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
+header img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 3px solid #007bff;
+}
+.header-text {
+    flex: 1;
+}
+.header-text h1 {
+    margin: 0;
+    font-size: 32px;
+    color: #007bff;
+}
+.header-text p {
+    margin: 10px 0 0;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* Dua kolom bawah */
+.main-content {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.left-column, .right-column {
+    flex: 1;
+    min-width: 300px;
+}
+
+/* Section Title */
+.section-title {
+    font-weight: 600;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 5px;
+}
+
+/* Kontak & Kemampuan */
+.left-column p, .left-column li {
+    margin: 6px 0;
+}
+.left-column ul {
+    padding-left: 15px;
+    margin: 0;
+}
+.left-column li {
+    list-style: disc;
+}
+.left-column a {
+    color: #007bff;
+    text-decoration: none;
+}
+.left-column a:hover {
+    text-decoration: underline;
+}
+
+/* Pendidikan & Pengalaman */
+.right-column p, .right-column li {
+    margin: 6px 0;
+}
+.right-column ul {
+    padding-left: 15px;
+    margin: 0;
+}
+.right-column li {
+    list-style: circle;
+}
+
+/* Skills bullet */
+.skills ul {
+    list-style: disc inside;
+}
+.skills li {
+    margin: 4px 0;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .main-content {
+        flex-direction: column;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Header -->
+    <header>
+        <img src="WhatsApp Image 2026-05-03 at 23.02.29.jpeg" alt="Farhan Al Fajri">
+        <div class="header-text">
+            <h1>Farhan Al Fajri</h1>
+            <p>
+                Web Developer | Programmer | Designer. Saat ini menempuh pendidikan di <strong>Universitas Muhammadiyah Riau (UMRI)</strong>, Prodi <strong>Teknik Informatika</strong>, semester 2. Hobi: berenang dan badminton.
+            </p>
+        </div>
+    </header>
+
+    <div class="main-content">
+        <!-- Kolom Kiri -->
+        <div class="left-column">
+            <div class="contact">
+                <div class="section-title">Kontak</div>
+                <p><i class="fas fa-envelope"></i> <a href="mailto:fajrifarhanzaky123@gmail.com">fajrifarhanzaky123@gmail.com</a></p>
+                <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/085119019467" target="_blank">085119019467</a></p>
+                <p><i class="fab fa-instagram"></i> <a href="https://www.instagram.com/farhanalfjr_" target="_blank">farhanalfjr_</a></p>
+                <p><i class="fab fa-tiktok"></i> <a href="https://www.tiktok.com/@faf.pku" target="_blank">faf.pku</a></p>
+            </div>
+
+            <div class="skills" style="margin-top:20px;">
+                <div class="section-title">Kemampuan</div>
+                <ul>
+                    <li>Web Development & Programming</li>
+                    <li>UI/UX Design</li>
+                    <li>Problem Solving & Analytical Thinking</li>
+                    <li>Soft Skills: Time Management, Communication, Teamwork</li>
+                    <li>Bahasa: Indonesia, Inggris</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Kolom Kanan -->
+        <div class="right-column">
+            <div class="education">
+                <div class="section-title">Pendidikan</div>
+                <p><strong>Universitas Muhammadiyah Riau (UMRI)</strong> – Teknik Informatika, Semester 2</p>
+                <p>MTS Salafiyah Syafiiyah / MAN 3 Jombang / SD Angkasa Pekanbaru / TK Miftahul Ilmi</p>
+            </div>
+
+            <div class="experience" style="margin-top:20px;">
+                <div class="section-title">Pengalaman</div>
+                <p><strong>Magang – Bengkel Otomotif Bengkel</strong></p>
+                <ul>
+                    <li>Belajar bekerja secara profesional dan mengelola waktu</li>
+                    <li>Meningkatkan disiplin, problem solving, dan komunikasi efektif</li>
+                    <li>Memperkuat etos kerja dan karakter profesional</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
